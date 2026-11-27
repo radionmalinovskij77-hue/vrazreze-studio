@@ -1,0 +1,26 @@
+{
+  "name": "В РАЗРЕЗЕ Studio",
+  "short_name": "В РАЗРЕЗЕ",
+  "description": "Центр автопостинга канала В РАЗРЕЗЕ (@vrazreze_3d) — YouTube Shorts, Instagram Reels, TikTok",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080c14",
+  "theme_color": "#080c14",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
